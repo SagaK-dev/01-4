@@ -12,3 +12,6 @@
 GitHub Pagesを使用する場合、Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save を選択してください。公開設定やデプロイはこのコミットでは変更していません。
 
 外部の画像、音源、広告、通信はありません。キーボードとタッチに対応しています。
+
+## 回帰テスト
+Node.js 20以上でリポジトリ直下から `node --test tests/game.test.mjs` を実行してください。依存パッケージの追加は不要です。実際のindex.html内スクリプトを固定データ・模擬DOMで検査します。ブラウザでの実操作は index.html を開いて確認できます。
